@@ -1,0 +1,26 @@
+{
+  "name": "codemap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "standalone": "npm run build && node scripts/standalone.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "lucide-react": "^0.525.0",
+    "@babel/parser": "^7.28.0",
+    "@lezer/python": "^1.1.18",
+    "fflate": "^0.8.2",
+    "prismjs": "^1.30.0",
+    "idb-keyval": "^6.2.2",
+    "@fontsource-variable/inter": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "prettier": "^3.5.3"
+  }
+}
